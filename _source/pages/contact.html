@@ -1,0 +1,52 @@
+<!-- ============ CONTACT HERO ============ -->
+<!-- Hero photo: /assets/img/contact-hero.jpg -->
+<section class="page-hero" style="--hero:url('/assets/img/contact-hero.jpg')">
+  <div>
+    <p class="kicker">Start With a Conversation</p>
+    <h1 style="max-width:1000px">Your Florida Move Starts Here</h1>
+    <p class="lead" style="max-width:1000px;margin-inline:auto">Not sure where you should live, when to move, or how Florida’s market impacts your decision?</p>
+    <p class="lead" style="max-width:1000px;margin-inline:auto">Whether you’re relocating, planning ahead, or ready to take action, our team starts by understanding your goals, timeline, and lifestyle — so every next step is intentional, not rushed.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACT CARD + FORM ============ -->
+<section class="contact-section textured">
+  <div class="contact-grid container">
+    <aside class="contact-card reveal">
+      <img src="/assets/img/adam-hancock.png" alt="" aria-hidden="true">
+      <div class="contact-card-inner">
+        <div><h3>Phone</h3><a href="tel:+19412632613">(941) 263-2613</a></div>
+        <div><h3>Email</h3><a href="mailto:info@thesunshinestateco.com">info@thesunshinestateco.com</a></div>
+        <div><h3>Location</h3><address>205 N Orange Ave #202<br>Sarasota, Florida 34236</address></div>
+        <div class="socials">
+          <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6c0-.9.6-1 1-1h2V1.1L14.2 1C11 1 10 3.3 10 5.4V8H7v4h3v11h4V12h3l.5-4z"/></svg></a>
+          <a href="https://www.youtube.com/@TheFloridaRelocationGuide" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+          <a href="https://www.instagram.com/thesunshinestatecompany/" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM22 7.7c-.1-1.6-.4-3-1.6-4.1S17.9 2.1 16.3 2c-1.6-.1-6.5-.1-8.1 0-1.6.1-3 .4-4.1 1.6S2.1 6.1 2 7.7c-.1 1.6-.1 6.5 0 8.1.1 1.6.4 3 1.6 4.1s2.5 1.5 4.1 1.6c1.6.1 6.5.1 8.1 0 1.6-.1 3-.4 4.1-1.6s1.5-2.5 1.6-4.1c.1-1.6.1-6.5 0-8.1z"/></svg></a>
+          <a href="https://www.linkedin.com/company/sunshine-state-company/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Netlify Forms: submissions show in Netlify → Forms → "contact" -->
+    <form class="contact-form reveal" name="contact" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" data-fub="General Inquiry" data-tags="Contact Form">
+      <input type="hidden" name="attribution" value="">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="sr-only"><label>Don’t fill this out: <input name="bot-field"></label></p>
+      <div class="cf-row">
+        <label><span class="sr-only">First Name</span><input name="first_name" placeholder="First Name *" required autocomplete="given-name"></label>
+        <label><span class="sr-only">Last Name</span><input name="last_name" placeholder="Last Name *" required autocomplete="family-name"></label>
+      </div>
+      <div class="cf-row">
+        <label><span class="sr-only">Email</span><input type="email" name="email" placeholder="Email *" required autocomplete="email"></label>
+        <label><span class="sr-only">Phone</span><input type="tel" name="phone" placeholder="Phone *" required autocomplete="tel"></label>
+      </div>
+      <label><span class="sr-only">Comments or questions</span><textarea name="message" rows="5" placeholder="Comments, Questions? *" required></textarea></label>
+      <label class="cf-consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        <span>I agree to be contacted via call, email, and text. To opt-out, reply ‘stop’ at any time or click the unsubscribe link in the emails. Message and data rates may apply. <a href="/privacy/">Privacy Policy</a> *</span>
+      </label>
+      <button type="submit" class="btn btn-white">Submit</button>
+    </form>
+  </div>
+</section>
+

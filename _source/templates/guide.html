@@ -1,0 +1,52 @@
+<!-- ============ GUIDE: {{title}} ============ -->
+<!-- Generated from guides.json — edit there, then run build.py -->
+<section class="guide-page">
+  <div class="container guide-grid">
+    <div class="guide-copy">
+      <p class="eyebrow gold"><span class="line"></span>{{kicker}} · {{edition}}</p>
+      <h1>{{title}}</h1>
+      <p class="guide-summary">{{summary}}</p>
+      <p class="inside">What’s inside</p>
+      <ul class="guide-bullets">{{bullets_html}}</ul>
+      <div class="guide-cover big{{cover_cls}}" style="--img:url('{{cover}}');--c:{{colors}}"><span>{{edition}}</span><strong>{{title}}</strong></div>
+    </div>
+
+    <div class="guide-form-wrap">
+      <form class="lead-card guide-form" name="guide-download" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field"
+            data-fub="Registration" data-tags="{{tag}}" data-success="inline" data-download="{{pdf}}">
+        <input type="hidden" name="form-name" value="guide-download">
+        <input type="hidden" name="guide" value="{{title}} ({{edition}})">
+        <input type="hidden" name="attribution" value="">
+        <p class="sr-only"><label>Don’t fill this out: <input name="bot-field"></label></p>
+        <h2>Get the Free Guide</h2>
+        <p class="lead-card-sub">Instant download — plus Adam’s Monthly Manifesto.</p>
+        <label class="fld"><span>First Name *</span><input name="first_name" required autocomplete="given-name"></label>
+        <label class="fld"><span>Last Name *</span><input name="last_name" required autocomplete="family-name"></label>
+        <label class="fld"><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
+        <label class="fld"><span>Phone *</span><input type="tel" name="phone" required autocomplete="tel"></label>
+        <label class="fld"><span>Estimated Timeline *</span>
+          <select name="timeline" required>
+            <option value="">Select…</option>
+            <option>0–3 Months</option><option>4–6 Months</option><option>7–12 Months</option><option>13–18 Months</option>
+            <option>19–24 Months</option><option>25–30 Months</option><option>31–36 Months+</option>
+          </select></label>
+        <label class="fld"><span>Price Range *</span>
+          <select name="budget" required>
+            <option value="">Select…</option>
+            <option>$350K–$500K</option><option>$500K–$750K</option><option>$750K–$1.0M</option><option>$1.0M–$1.5M</option>
+            <option>$1.5M–$2.0M</option><option>$2.0M–$2.5M</option><option>$2.5M–$3.0M</option><option>$3.0M+</option>
+          </select></label>
+        <label class="fld fld-full"><span>Where Are You Relocating From? *</span><input name="moving_from" required placeholder="City, State"></label>
+        <label class="fld fld-full"><span>Reason for Relocation *</span><input name="reason" required placeholder="Retirement, work, family, lifestyle…"></label>
+        <label class="consent fld-full"><input type="checkbox" name="consent" value="yes" required><span>By submitting this form, you agree to receive communications from Sunshine State Company via call, text, or automated means. Consent is not a condition of purchase. Message and data rates may apply. Message frequency varies. You can reply STOP at any time to opt out. <a href="/privacy/">Privacy Policy</a> *</span></label>
+        <button type="submit" class="btn btn-gold fld-full">Download the Guide</button>
+      </form>
+      <div class="lead-card guide-success" hidden>
+        <h2>It’s yours.</h2>
+        <p>Your download should start automatically. If it doesn’t, use the button below.</p>
+        <a class="btn btn-gold" href="{{pdf}}" target="_blank" rel="noopener" download>Download {{title}}</a>
+        <p class="fine">Want help applying it to your move? <a href="/plan/">Get your free relocation plan →</a></p>
+      </div>
+    </div>
+  </div>
+</section>

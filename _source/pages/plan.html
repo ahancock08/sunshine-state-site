@@ -1,0 +1,108 @@
+<!-- ============ RELOCATION PLAN ============ -->
+<section class="plan-page textured">
+  <div class="container plan-grid">
+    <div class="plan-copy">
+      <p class="eyebrow"><span class="line"></span>Free · No Pressure · 2 Minutes</p>
+      <h1>Get Your Florida Relocation Plan</h1>
+      <p class="plan-lead">You’ve watched the videos. Now let’s narrow Florida down to the places that actually fit you.</p>
+      <ul class="plan-list">
+        <li><strong>Your shortlist of areas</strong> based on budget, lifestyle, and timeline</li>
+        <li><strong>The tradeoffs</strong> — taxes, insurance, HOAs, commutes, new vs. resale</li>
+        <li><strong>Communities &amp; builders</strong> worth a closer look (and the ones to skip)</li>
+        <li><strong>A realistic timeline</strong> from first visit to keys in hand</li>
+      </ul>
+      <div class="plan-adam">
+        <img src="/assets/img/adam-hancock.png" alt="Adam Hancock" width="900" height="1400">
+        <p><strong>Adam Hancock</strong><br>The Florida Relocation Guide · 12M+ views · 54K+ subscribers</p>
+      </div>
+    </div>
+
+    <form class="plan-form" id="plan-form" name="relocation-plan" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" data-fub="General Inquiry" data-tags="Relocation Plan" novalidate>
+      <input type="hidden" name="form-name" value="relocation-plan">
+      <input type="hidden" name="attribution" value="">
+      <p class="sr-only"><label>Don’t fill this out: <input name="bot-field"></label></p>
+
+      <div class="plan-progress" aria-hidden="true"><span id="plan-bar"></span></div>
+      <p class="plan-step-label" id="plan-step-label">Step 1 of 4</p>
+
+      <!-- STEP 1 -->
+      <fieldset class="plan-step" data-step="1">
+        <legend>What are you planning?</legend>
+        <div class="choice-grid">
+          <label class="choice"><input type="radio" name="intent" value="Buying in Florida" required><span>Buying in Florida</span></label>
+          <label class="choice"><input type="radio" name="intent" value="Selling in Florida"><span>Selling in Florida</span></label>
+          <label class="choice"><input type="radio" name="intent" value="Buying and selling"><span>Buying &amp; selling</span></label>
+          <label class="choice"><input type="radio" name="intent" value="Still researching"><span>Still researching</span></label>
+        </div>
+      </fieldset>
+
+      <!-- STEP 2 -->
+      <fieldset class="plan-step" data-step="2" hidden>
+        <legend>Timeline &amp; budget</legend>
+        <p class="sub">When would you like to move?</p>
+        <div class="choice-grid">
+          <label class="choice"><input type="radio" name="timeline" value="0–3 months" required><span>0–3 months</span></label>
+          <label class="choice"><input type="radio" name="timeline" value="3–6 months"><span>3–6 months</span></label>
+          <label class="choice"><input type="radio" name="timeline" value="6–12 months"><span>6–12 months</span></label>
+          <label class="choice"><input type="radio" name="timeline" value="12+ months"><span>12+ months</span></label>
+        </div>
+        <label class="fld fld-full"><span>Budget *</span>
+          <select name="budget" required>
+            <option value="">Select a range…</option>
+            <option>Under $400K</option><option>$400K–$600K</option><option>$600K–$900K</option>
+            <option>$900K–$1.5M</option><option>$1.5M–$3M</option><option>$3M+</option><option>Not sure yet</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- STEP 3 -->
+      <fieldset class="plan-step" data-step="3" hidden>
+        <legend>Where are you looking?</legend>
+        <p class="sub">Pick any that interest you.</p>
+        <div class="choice-grid three">
+          <label class="choice"><input type="checkbox" name="areas" value="Sarasota"><span>Sarasota</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Lakewood Ranch"><span>Lakewood Ranch</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Wellen Park / Venice"><span>Wellen Park / Venice</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Bradenton / Parrish"><span>Bradenton / Parrish</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="St. Petersburg"><span>St. Petersburg</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Tampa"><span>Tampa</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Fort Myers"><span>Fort Myers</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Naples"><span>Naples</span></label>
+          <label class="choice"><input type="checkbox" name="areas" value="Not sure yet"><span>Not sure yet</span></label>
+        </div>
+        <div class="fld-row">
+          <label class="fld"><span>Where are you moving from? *</span><input name="moving_from" placeholder="City, State" required></label>
+          <label class="fld"><span>How did you find us? *</span>
+            <select name="found_via" required>
+              <option value="">Select…</option><option>YouTube</option><option>Google search</option><option>Instagram / Facebook</option><option>Referral</option><option>Other</option>
+            </select>
+          </label>
+        </div>
+        <label class="fld fld-full"><span>Which video brought you here? (optional)</span><input name="video" placeholder="e.g. Lakewood Ranch in Under 10 Minutes"></label>
+      </fieldset>
+
+      <!-- STEP 4 -->
+      <fieldset class="plan-step" data-step="4" hidden>
+        <legend>Where should we send your plan?</legend>
+        <div class="fld-row">
+          <label class="fld"><span>First Name *</span><input name="first_name" required autocomplete="given-name"></label>
+          <label class="fld"><span>Last Name *</span><input name="last_name" required autocomplete="family-name"></label>
+        </div>
+        <div class="fld-row">
+          <label class="fld"><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
+          <label class="fld"><span>Phone *</span><input type="tel" name="phone" required autocomplete="tel"></label>
+        </div>
+        <label class="fld fld-full"><span>Anything else we should know?</span><textarea name="message" rows="3" placeholder="Must-haves, deal-breakers, questions…"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree to be contacted via call, email, and text. Reply ‘stop’ to opt out. Message and data rates may apply. <a href="/privacy/">Privacy Policy</a> *</span></label>
+      </fieldset>
+
+      <p class="plan-error" id="plan-error" role="alert" hidden></p>
+      <div class="plan-nav">
+        <button type="button" class="btn btn-outline-light" id="plan-back" hidden>Back</button>
+        <button type="button" class="btn btn-gold" id="plan-next">Continue</button>
+        <button type="submit" class="btn btn-gold" id="plan-submit" hidden>Get My Plan</button>
+      </div>
+    </form>
+  </div>
+</section>
+

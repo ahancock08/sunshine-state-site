@@ -1,0 +1,30 @@
+<!-- ============ 7. STAY CONNECTED ============ -->
+<section class="connect" id="contact">
+  <div class="connect-bg">
+    <div class="connect-inner">
+      <p class="eyebrow gold center"><span class="line"></span>Adam’s Monthly Manifesto</p>
+      <h2>Stay Connected</h2>
+      <p>Forget your run-of-the-mill realtor newsletter. Adam’s Monthly Manifesto is your real-time, on-the-ground report — think of it as your real estate geek in the streets. Get insider access to Florida’s best quick-move-ins, builder incentives, new releases, and market insights before anyone else. Once a month, straight to your inbox.</p>
+
+      <!-- Netlify Forms: submissions appear in Netlify dashboard → Forms -->
+      <form name="newsletter" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" class="connect-form" data-fub="Registration" data-tags="Newsletter: Adam's Monthly Manifesto">
+        <input type="hidden" name="attribution" value="">
+        <input type="hidden" name="form-name" value="newsletter">
+        <p class="sr-only"><label>Don’t fill this out: <input name="bot-field"></label></p>
+        <div class="field-stack">
+          <label class="sr-only" for="fn">First Name</label>
+          <input id="fn" name="first_name" type="text" placeholder="First Name *" required autocomplete="given-name">
+          <label class="sr-only" for="ln">Last Name</label>
+          <input id="ln" name="last_name" type="text" placeholder="Last Name *" required autocomplete="family-name">
+          <label class="sr-only" for="em">Email</label>
+          <input id="em" name="email" type="email" placeholder="Email *" required autocomplete="email">
+          <label class="sr-only" for="ph">Phone</label>
+          <input id="ph" name="phone" type="tel" placeholder="Phone *" required autocomplete="tel">
+        </div>
+        <button type="submit" class="btn btn-white">Submit</button>
+      </form>
+      <p class="form-consent">By submitting, you agree to receive emails and texts from Sunshine State Company. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+

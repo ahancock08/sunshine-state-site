@@ -1,0 +1,156 @@
+# Static site — no build command needed. Publish this folder as-is.
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Keep old AgentFire URLs working (add more as needed)
+[[redirects]]
+  from = "/relocation/"
+  to = "/buyers/"
+  status = 301
+[[redirects]]
+  from = "/contact-us/"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/team/"
+  to = "/about/#team"
+  status = 301
+
+[[redirects]]
+  from = "/sarasota-relocation-guide/"
+  to = "/guides/sarasota-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/sarasota-condo-guide/"
+  to = "/guides/sarasota-condo-guide/"
+  status = 301
+
+# Old AgentFire guide URLs (keeps YouTube description links working)
+[[redirects]]
+  from = "/2027-sarasota-relo-guide/"
+  to = "/guides/sarasota-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/2027-sarasota-relo-guide"
+  to = "/guides/sarasota-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/2026-sarasota-condo-guide/"
+  to = "/guides/sarasota-condo-guide/"
+  status = 301
+[[redirects]]
+  from = "/2026-sarasota-condo-guide"
+  to = "/guides/sarasota-condo-guide/"
+  status = 301
+[[redirects]]
+  from = "/2026-sarasota-relocation-playbook/"
+  to = "/guides/sarasota-relocation-playbook/"
+  status = 301
+[[redirects]]
+  from = "/2026-sarasota-relocation-playbook"
+  to = "/guides/sarasota-relocation-playbook/"
+  status = 301
+[[redirects]]
+  from = "/lakewood-ranch-a-to-z/"
+  to = "/guides/lakewood-ranch-a-to-z/"
+  status = 301
+[[redirects]]
+  from = "/lakewood-ranch-a-to-z"
+  to = "/guides/lakewood-ranch-a-to-z/"
+  status = 301
+[[redirects]]
+  from = "/2026-wellen-park-relocation-guide/"
+  to = "/guides/wellen-park-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/2026-wellen-park-relocation-guide"
+  to = "/guides/wellen-park-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/2026-parrish-fl-relocation-guide/"
+  to = "/guides/parrish-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/2026-parrish-fl-relocation-guide"
+  to = "/guides/parrish-relocation-guide/"
+  status = 301
+[[redirects]]
+  from = "/western-bradenton-2026/"
+  to = "/guides/western-bradenton-guide/"
+  status = 301
+[[redirects]]
+  from = "/western-bradenton-2026"
+  to = "/guides/western-bradenton-guide/"
+  status = 301
+[[redirects]]
+  from = "/best-places-near-tampa-fl/"
+  to = "/guides/best-places-near-tampa/"
+  status = 301
+[[redirects]]
+  from = "/best-places-near-tampa-fl"
+  to = "/guides/best-places-near-tampa/"
+  status = 301
+[[redirects]]
+  from = "/best-places-2027/"
+  to = "/guides/best-places-to-live-in-florida/"
+  status = 301
+[[redirects]]
+  from = "/best-places-2027"
+  to = "/guides/best-places-to-live-in-florida/"
+  status = 301
+[[redirects]]
+  from = "/beach-towns-2026/"
+  to = "/guides/florida-beach-towns/"
+  status = 301
+[[redirects]]
+  from = "/beach-towns-2026"
+  to = "/guides/florida-beach-towns/"
+  status = 301
+[[redirects]]
+  from = "/new-home-buyer-guide/"
+  to = "/guides/new-home-buyer-guide/"
+  status = 301
+[[redirects]]
+  from = "/new-home-buyer-guide"
+  to = "/guides/new-home-buyer-guide/"
+  status = 301
+[[redirects]]
+  from = "/luxury-sales-sarasota/"
+  to = "/guides/sarasota-luxury-sales/"
+  status = 301
+[[redirects]]
+  from = "/luxury-sales-sarasota"
+  to = "/guides/sarasota-luxury-sales/"
+  status = 301
+
+# Don't serve the template source
+[[redirects]]
+  from = "/_source/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[headers]]
+  for = "/assets/guides/*.xlsx"
+  [headers.values]
+    Content-Type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    Content-Disposition = "attachment; filename=\"Sarasota-Luxury-Market-Report-2022-2026.xlsx\""

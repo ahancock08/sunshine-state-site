@@ -1,10 +1,11 @@
-<!-- ============ RELOCATION PLAN ============ -->
+<!-- ============ DISCOVERY CALL (formerly Relocation Plan) ============ -->
 <section class="plan-page textured">
   <div class="container plan-grid">
     <div class="plan-copy">
-      <p class="eyebrow"><span class="line"></span>Free · No Pressure · 2 Minutes</p>
-      <h1>Get Your Florida Relocation Plan</h1>
-      <p class="plan-lead">You’ve watched the videos. Now let’s narrow Florida down to the places that actually fit you.</p>
+      <p class="eyebrow"><span class="line"></span>Free · No Pressure</p>
+      <h1>Schedule a Discovery Call</h1>
+      <p class="plan-lead">You’ve watched the videos. Now let’s talk through your move and narrow Florida down to the places that actually fit you.</p>
+      <p class="inside-dark">What we’ll cover on the call</p>
       <ul class="plan-list">
         <li><strong>Your shortlist of areas</strong> based on budget, lifestyle, and timeline</li>
         <li><strong>The tradeoffs</strong> — taxes, insurance, HOAs, commutes, new vs. resale</li>
@@ -17,8 +18,8 @@
       </div>
     </div>
 
-    <form class="plan-form" id="plan-form" name="relocation-plan" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" data-fub="General Inquiry" data-tags="Relocation Plan" novalidate>
-      <input type="hidden" name="form-name" value="relocation-plan">
+    <form class="plan-form" id="plan-form" name="discovery-call" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field" data-fub="General Inquiry" data-tags="Discovery Call" novalidate>
+      <input type="hidden" name="form-name" value="discovery-call">
       <input type="hidden" name="attribution" value="">
       <p class="sr-only"><label>Don’t fill this out: <input name="bot-field"></label></p>
 
@@ -83,7 +84,7 @@
 
       <!-- STEP 4 -->
       <fieldset class="plan-step" data-step="4" hidden>
-        <legend>Where should we send your plan?</legend>
+        <legend>How should we reach you?</legend>
         <div class="fld-row">
           <label class="fld"><span>First Name *</span><input name="first_name" required autocomplete="given-name"></label>
           <label class="fld"><span>Last Name *</span><input name="last_name" required autocomplete="family-name"></label>
@@ -92,7 +93,7 @@
           <label class="fld"><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
           <label class="fld"><span>Phone *</span><input type="tel" name="phone" required autocomplete="tel"></label>
         </div>
-        <label class="fld fld-full"><span>Anything else we should know?</span><textarea name="message" rows="3" placeholder="Must-haves, deal-breakers, questions…"></textarea></label>
+        <label class="fld fld-full"><span>Anything else we should know?</span><textarea name="message" rows="3" placeholder="Best days and times to talk, must-haves, questions…"></textarea></label>
         <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree to be contacted via call, email, and text. Reply ‘stop’ to opt out. Message and data rates may apply. <a href="/privacy/">Privacy Policy</a> *</span></label>
       </fieldset>
 
@@ -100,7 +101,7 @@
       <div class="plan-nav">
         <button type="button" class="btn btn-outline-light" id="plan-back" hidden>Back</button>
         <button type="button" class="btn btn-gold" id="plan-next">Continue</button>
-        <button type="submit" class="btn btn-gold" id="plan-submit" hidden>Get My Plan</button>
+        <button type="submit" class="btn btn-gold" id="plan-submit" hidden>Schedule My Call</button>
       </div>
     </form>
   </div>

@@ -225,7 +225,8 @@
   if (ty) {
     var f = new URLSearchParams(location.search).get("f");
     var msgs = {
-      "relocation-plan": "Your relocation plan request is in. A member of our team will reach out shortly to talk through your shortlist.",
+      "discovery-call": "Your discovery call request is in. A member of our team will reach out shortly to find a time that works for you.",
+      "relocation-plan": "Your request is in. A member of our team will reach out shortly.",
       "home-value": "Your home value request is in. We’ll review your property and follow up, usually within one business day.",
       "newsletter": "You’re on the list for Adam’s Monthly Manifesto. Watch your inbox."
     };

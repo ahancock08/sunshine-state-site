@@ -649,6 +649,8 @@ p { margin: 0 0 1.1em; }
   .plan-nav .btn { flex: 1; }
 }
 
+.inside-dark { text-transform: uppercase; letter-spacing: .25em; font-size: .85rem; color: var(--muted); margin: 2rem 0 0; }
+
 /* Legal page */
 .legal-page { padding: 5rem 0 6rem; }
 .legal-body { max-width: 860px; }

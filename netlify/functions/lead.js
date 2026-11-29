@@ -67,7 +67,8 @@ exports.handler = async (event) => {
   if (d._page) lines.push("Submitted on: " + clip(d._page, 300));
 
   const body = {
-    source: fromYouTube ? "YouTube – The Florida Relocation Guide" : "TheSunshineStateCo.com",
+    // Guide downloads use the guide's name as the lead source (e.g. "Sarasota Condo Guide (2027 Edition)")
+    source: d.guide ? clip(d.guide, 120) : (fromYouTube ? "YouTube – The Florida Relocation Guide" : "TheSunshineStateCo.com"),
     system: "SSC Website",
     type: TYPES.has(d._type) ? d._type : "General Inquiry",
     message: lines.join("\n"),

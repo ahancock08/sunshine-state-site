@@ -56,3 +56,9 @@ favicon.png, og-image.jpg (1200x630)
 ## Editing
 Shared header/footer/newsletter: _source/partials/*.html. Page bodies: _source/pages/*.html.
 After edits run `python3 _source/build.py .` from this folder. Homepage article cards: js/posts.js.
+
+## Blog & Articles + Condo Geek
+Articles live in _source/articles.json (title, SEO title, description, YouTube id, date, categories, condo true/false, matching guide, FAQs)
+and _source/articles/<slug>.html (the article body). <!--CTA--> in a body marks where the inline free-guide box goes.
+"condo": true puts an article on /condo-geek/ as well as /articles/.
+Run `python3 _source/build.py .` to rebuild: it generates each article page, both hubs, the homepage article cards (js/posts.js) and the sitemap.

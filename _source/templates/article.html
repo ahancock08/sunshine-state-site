@@ -1,0 +1,48 @@
+<!-- ============ ARTICLE: {{title}} ============ -->
+<!-- Generated from articles.json + articles/{{slug}}.html — edit there, then run build.py -->
+<article class="article">
+  <header class="article-hero">
+    <div class="container article-hero-inner">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/articles/">Blog &amp; Articles</a>{{crumb_condo}}</nav>
+      <div class="article-cats">{{cats_html}}</div>
+      <h1>{{title}}</h1>
+      <p class="article-dek">{{excerpt}}</p>
+      <p class="article-meta"><span>By Adam Hancock</span><span>{{date_human}}</span><span>{{read_time}} min read</span></p>
+    </div>
+  </header>
+
+  <div class="container article-grid">
+    <div class="article-main">
+      <div class="yt-lite" data-id="{{video_id}}" data-title="{{title_attr}}">
+        <img src="https://i.ytimg.com/vi/{{video_id}}/hqdefault.jpg" alt="Video: {{title_attr}}" width="480" height="360" loading="eager">
+        <button type="button" class="yt-play" aria-label="Play video: {{title_attr}}"><svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></button>
+        <noscript><a href="https://www.youtube.com/watch?v={{video_id}}">Watch on YouTube</a></noscript>
+      </div>
+      <p class="yt-caption">Prefer to watch? This article is the written version of <a href="https://www.youtube.com/watch?v={{video_id}}" target="_blank" rel="noopener">my video on The Florida Relocation Guide</a>.</p>
+
+      <div class="prose">{{body}}</div>
+
+      <section class="article-faq" aria-labelledby="faq-h">
+        <h2 id="faq-h">Frequently asked questions</h2>
+        {{faq_html}}
+      </section>
+
+      <div class="article-end-cta">
+        <div>
+          <p class="eyebrow gold"><span class="line"></span>Ready when you are</p>
+          <h2>Talk it through with our team</h2>
+          <p>We specialize in relocation. A short, no-pressure call can save you a lot of guesswork before your first visit.</p>
+        </div>
+        <a href="/plan/" class="btn btn-gold">Schedule a Discovery Call</a>
+      </div>
+    </div>
+
+    <aside class="article-aside" id="get-guide">
+      <div class="aside-sticky">
+        {{guide_form}}
+      </div>
+    </aside>
+  </div>
+
+  {{related_html}}
+</article>

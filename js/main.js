@@ -233,6 +233,31 @@
     if (msgs[f]) ty.textContent = msgs[f];
   }
 
+  /* Lite YouTube embeds (load the player only on click) */
+  $$(".yt-lite").forEach(function (box) {
+    box.addEventListener("click", function () {
+      if (box.querySelector("iframe")) return;
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.id + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+      f.title = box.dataset.title || "YouTube video";
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      f.allowFullscreen = true;
+      box.appendChild(f);
+    });
+  });
+
+  /* Articles hub search */
+  var ag = $("#article-grid");
+  if (ag) {
+    var acards = $$(".post-card", ag), aq = $("#aq");
+    $("#article-search").addEventListener("submit", function (e) { e.preventDefault(); });
+    aq.addEventListener("input", function () {
+      var t = aq.value.trim().toLowerCase(), shown = 0;
+      acards.forEach(function (c) { var ok = !t || c.textContent.toLowerCase().indexOf(t) > -1; c.hidden = !ok; if (ok) shown++; });
+      $("#article-empty").hidden = shown > 0;
+    });
+  }
+
   /* Cookie banner */
   var cookie = $("#cookie");
   try {

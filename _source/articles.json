@@ -7,14 +7,29 @@
     "excerpt": "U.S. News dropped Sarasota from the top 250 places to retire. Here’s how the rankings changed, what they miss, and where other Florida towns really do win.",
     "video_id": "_d38nBMNcbE",
     "date": "2026-11-29",
-    "categories": ["Retirement", "Sarasota"],
+    "categories": [
+      "Retirement",
+      "Sarasota"
+    ],
     "condo": false,
     "guide": "sarasota-relocation-guide",
     "faq": [
-      ["Is Sarasota still a good place to retire in 2027?", "For most retirees who can afford it, yes. Sarasota combines beaches, a deep arts and restaurant scene, master-planned communities, strong healthcare and easy airport access in one compact metro. It’s not the cheapest option in Florida, but it makes the fewest meaningful sacrifices across the categories most retirees care about."],
-      ["Why did Sarasota drop in the U.S. News best places to retire ranking?", "Mainly because of a change in method. Starting in 2026, U.S. News began evaluating individual cities instead of whole metro areas, and affordability plus retiree taxes now make up about 40% of the score. That favors lower-cost towns and evaluates the City of Sarasota alone, not the greater area most people actually move to."],
-      ["What are cheaper alternatives to Sarasota for retirees in Florida?", "Palm Coast, Ocala, parts of Central Florida and Homosassa Springs generally offer lower home prices. Within the Sarasota metro itself, Parrish and Englewood are lower-cost alternatives to Lakewood Ranch and Venice. Always compare total cost of ownership — property taxes, insurance, flood insurance and HOA fees — not just the purchase price."],
-      ["Does Sarasota have 55+ communities?", "Yes. The area has several active-adult options, including Brightmore at Wellen Park and 55+ neighborhoods in Lakewood Ranch, alongside non-age-restricted communities with similar amenities. If you want an entire town built around retirement, The Villages is the main alternative."]
+      [
+        "Is Sarasota still a good place to retire in 2027?",
+        "For most retirees who can afford it, yes. Sarasota combines beaches, a deep arts and restaurant scene, master-planned communities, strong healthcare and easy airport access in one compact metro. It’s not the cheapest option in Florida, but it makes the fewest meaningful sacrifices across the categories most retirees care about."
+      ],
+      [
+        "Why did Sarasota drop in the U.S. News best places to retire ranking?",
+        "Mainly because of a change in method. Starting in 2026, U.S. News began evaluating individual cities instead of whole metro areas, and affordability plus retiree taxes now make up about 40% of the score. That favors lower-cost towns and evaluates the City of Sarasota alone, not the greater area most people actually move to."
+      ],
+      [
+        "What are cheaper alternatives to Sarasota for retirees in Florida?",
+        "Palm Coast, Ocala, parts of Central Florida and Homosassa Springs generally offer lower home prices. Within the Sarasota metro itself, Parrish and Englewood are lower-cost alternatives to Lakewood Ranch and Venice. Always compare total cost of ownership — property taxes, insurance, flood insurance and HOA fees — not just the purchase price."
+      ],
+      [
+        "Does Sarasota have 55+ communities?",
+        "Yes. The area has several active-adult options, including Brightmore at Wellen Park and 55+ neighborhoods in Lakewood Ranch, alongside non-age-restricted communities with similar amenities. If you want an entire town built around retirement, The Villages is the main alternative."
+      ]
     ]
   },
   {
@@ -25,15 +40,34 @@
     "excerpt": "Waldorf Astoria, Mira Mar, Amara, The Owen, 1000 Boulevard of the Arts, Saravela and The Edge — compared side by side, with pricing and who each one fits.",
     "video_id": "G3PFhU_6uIM",
     "date": "2026-11-28",
-    "categories": ["Condos", "New Construction", "Downtown Sarasota"],
+    "categories": [
+      "Condos",
+      "New Construction",
+      "Downtown Sarasota"
+    ],
     "condo": true,
     "guide": "sarasota-condo-guide",
     "faq": [
-      ["What is the height limit for condos in Sarasota?", "Most condo buildings downtown and in The Quay top out around 18 stories. Golden Gate Point is limited to 10 stories and has no commercial zoning. Unlike Tampa or Miami, that keeps skylines and views more stable over time."],
-      ["What is the least expensive new luxury condo in downtown Sarasota?", "Among the projects in this comparison, Saravela in the Rosemary District starts around $900K and 1000 Boulevard of the Arts in The Quay starts around $1.5M, as of late 2026. Pricing and availability change often, so check current numbers."],
-      ["Which new Sarasota condos can I move into soon?", "The Owen on Golden Gate Point is complete, so you can tour your actual unit. The Edge downtown was expected to deliver by the end of 2026. Most other pre-construction projects are delivering between 2027 and 2029."],
-      ["Which Sarasota condos have boat slips?", "Amara on Golden Gate Point includes a private marina with 21 slips for residents, integrated directly into the property."],
-      ["Can I rent out a new condo in Sarasota?", "It depends on the building’s rules. Saravela is designed for it, with furnished turnkey units and rental-friendly policies. Many luxury buildings restrict short-term rentals, so confirm the minimum lease terms before you buy."]
+      [
+        "What is the height limit for condos in Sarasota?",
+        "Most condo buildings downtown and in The Quay top out around 18 stories. Golden Gate Point is limited to 10 stories and has no commercial zoning. Unlike Tampa or Miami, that keeps skylines and views more stable over time."
+      ],
+      [
+        "What is the least expensive new luxury condo in downtown Sarasota?",
+        "Among the projects in this comparison, Saravela in the Rosemary District starts around $900K and 1000 Boulevard of the Arts in The Quay starts around $1.5M, as of late 2026. Pricing and availability change often, so check current numbers."
+      ],
+      [
+        "Which new Sarasota condos can I move into soon?",
+        "The Owen on Golden Gate Point is complete, so you can tour your actual unit. The Edge downtown was expected to deliver by the end of 2026. Most other pre-construction projects are delivering between 2027 and 2029."
+      ],
+      [
+        "Which Sarasota condos have boat slips?",
+        "Amara on Golden Gate Point includes a private marina with 21 slips for residents, integrated directly into the property."
+      ],
+      [
+        "Can I rent out a new condo in Sarasota?",
+        "It depends on the building’s rules. Saravela is designed for it, with furnished turnkey units and rental-friendly policies. Many luxury buildings restrict short-term rentals, so confirm the minimum lease terms before you buy."
+      ]
     ]
   },
   {
@@ -44,14 +78,29 @@
     "excerpt": "Traffic, beach season, restaurants, schools and airports — six realistic observations about living in Sarasota from a local who has helped 1,300+ families move here.",
     "video_id": "YWQF_oWPkCU",
     "date": "2026-11-27",
-    "categories": ["Living in Sarasota", "Relocation"],
+    "categories": [
+      "Living in Sarasota",
+      "Relocation"
+    ],
     "condo": false,
     "guide": "sarasota-relocation-guide",
     "faq": [
-      ["Is Sarasota, Florida still worth moving to in 2027?", "For most people, yes — if you go in with realistic expectations. You get world-class beaches, a strong restaurant and arts scene, good schools and access to Tampa, but also more traffic, seasonal crowds and ongoing growth than five to ten years ago."],
-      ["How bad is traffic in Sarasota?", "It has grown along with the population. A 12- to 15-mile drive, such as downtown Sarasota to central Lakewood Ranch, can take around 30 minutes. Road expansion is ongoing, so expect construction for years to come."],
-      ["When are Sarasota beaches most crowded?", "Peak season runs roughly from mid-November through spring. Weekends around midday are the busiest. Going early in the morning, or choosing less obvious beaches like Longboat Key, Casey Key or Manasota Key, makes a big difference."],
-      ["What airports serve Sarasota?", "Sarasota Bradenton International (SRQ) is a few miles north of downtown and offers dozens of nonstop destinations. Tampa International is about 60 miles north, and Southwest Florida International in Fort Myers is an option for the southern part of the county."]
+      [
+        "Is Sarasota, Florida still worth moving to in 2027?",
+        "For most people, yes — if you go in with realistic expectations. You get world-class beaches, a strong restaurant and arts scene, good schools and access to Tampa, but also more traffic, seasonal crowds and ongoing growth than five to ten years ago."
+      ],
+      [
+        "How bad is traffic in Sarasota?",
+        "It has grown along with the population. A 12- to 15-mile drive, such as downtown Sarasota to central Lakewood Ranch, can take around 30 minutes. Road expansion is ongoing, so expect construction for years to come."
+      ],
+      [
+        "When are Sarasota beaches most crowded?",
+        "Peak season runs roughly from mid-November through spring. Weekends around midday are the busiest. Going early in the morning, or choosing less obvious beaches like Longboat Key, Casey Key or Manasota Key, makes a big difference."
+      ],
+      [
+        "What airports serve Sarasota?",
+        "Sarasota Bradenton International (SRQ) is a few miles north of downtown and offers dozens of nonstop destinations. Tampa International is about 60 miles north, and Southwest Florida International in Fort Myers is an option for the southern part of the county."
+      ]
     ]
   },
   {
@@ -62,14 +111,190 @@
     "excerpt": "Where luxury buyers actually spent their money over 4.5 years, what $2M–$2.5M buys in each part of town, and a free spreadsheet to explore it yourself.",
     "video_id": "xfr5Cpuqmwc",
     "date": "2026-11-26",
-    "categories": ["Luxury", "Market Data"],
+    "categories": [
+      "Luxury",
+      "Market Data"
+    ],
     "condo": false,
     "guide": "sarasota-luxury-sales",
     "faq": [
-      ["Where do most luxury homes sell in Sarasota?", "By volume, Lakewood Ranch accounts for about 23% of $1.5M+ sales. Downtown/Lido/Bird Key, Longboat Key, Siesta Key and Central Sarasota west of I-75 round out the top five, which together make up about 70% of luxury closings."],
-      ["Where do $4 million-plus homes sell in Sarasota?", "At the top of the market, Longboat Key, Downtown/Lido/Bird Key and Siesta Key account for about 60% of $4M+ closings. Lakewood Ranch falls to roughly 7%."],
-      ["What does $2 million buy in Sarasota?", "It depends heavily on location. In this data, a $2M–$2.5M single-family home averaged about 3,700 sq ft built around 2017 in Lakewood Ranch, versus about 2,100 sq ft built around 1981 on Anna Maria Island."],
-      ["What is the price per square foot for luxury homes on Longboat Key?", "Luxury sales on Longboat Key averaged over $1,100 per square foot in this study, and Anna Maria Island about $1,280 — roughly double inland luxury areas."]
+      [
+        "Where do most luxury homes sell in Sarasota?",
+        "By volume, Lakewood Ranch accounts for about 23% of $1.5M+ sales. Downtown/Lido/Bird Key, Longboat Key, Siesta Key and Central Sarasota west of I-75 round out the top five, which together make up about 70% of luxury closings."
+      ],
+      [
+        "Where do $4 million-plus homes sell in Sarasota?",
+        "At the top of the market, Longboat Key, Downtown/Lido/Bird Key and Siesta Key account for about 60% of $4M+ closings. Lakewood Ranch falls to roughly 7%."
+      ],
+      [
+        "What does $2 million buy in Sarasota?",
+        "It depends heavily on location. In this data, a $2M–$2.5M single-family home averaged about 3,700 sq ft built around 2017 in Lakewood Ranch, versus about 2,100 sq ft built around 1981 on Anna Maria Island."
+      ],
+      [
+        "What is the price per square foot for luxury homes on Longboat Key?",
+        "Luxury sales on Longboat Key averaged over $1,100 per square foot in this study, and Anna Maria Island about $1,280 — roughly double inland luxury areas."
+      ]
+    ]
+  },
+  {
+    "slug": "best-places-to-live-in-florida-2027",
+    "title": "The 7 Best Places to Live in Florida in 2027 (Based on What’s Changing)",
+    "seo_title": "7 Best Places to Live in Florida in 2027",
+    "description": "Palm Beach County, Palm Coast, Fort Myers/Cape Coral, Orlando, Jacksonville/St. Augustine, Tampa Bay and Sarasota — why each made the 2027 list, the market conditions, and who each place is really right for.",
+    "excerpt": "Seven places across both coasts, the center and the northeast — what’s changing in each market for 2027 and who each one is really right for.",
+    "video_id": "lW9bZAq4Lz0",
+    "date": "2026-11-25",
+    "categories": [
+      "Florida Relocation",
+      "Best Places"
+    ],
+    "condo": false,
+    "guide": "best-places-to-live-in-florida",
+    "faq": [
+      [
+        "What is the best place to live in Florida in 2027?",
+        "It depends on what you need. My top pick if you can only choose one is Sarasota, for its combination of beaches, culture, a walkable downtown and top master-planned suburbs. Tampa Bay is the best big-city option on the Gulf Coast, and Jacksonville/St. Augustine and Orlando are strong for different reasons."
+      ],
+      [
+        "What is the most affordable coastal place to live in Florida?",
+        "Of the places on this list, Palm Coast stands out, with an average sale price around $360,000 and new construction arriving. Fort Myers and Cape Coral can also save you hundreds of thousands of dollars compared with Sarasota or Naples for a similar home."
+      ],
+      [
+        "Is it a good time to buy a home in Florida?",
+        "In many Florida markets, late 2026 is one of the most buyer-friendly environments in years, with more inventory, price reductions and builder incentives. Condos in particular, such as in Palm Beach County, offer buyers more leverage than they’ve had in a long time."
+      ],
+      [
+        "Which Florida city is best for families and dual-career households?",
+        "Orlando is the most versatile option, with a diverse job market and housing in every direction. Jacksonville’s St. Johns County suburbs are also popular for their highly rated public school district."
+      ]
+    ]
+  },
+  {
+    "slug": "the-edge-condo-downtown-sarasota",
+    "title": "The Edge: The Last New Downtown Sarasota Condo Until 2028? Jump or Wait",
+    "seo_title": "The Edge Condos Downtown Sarasota: Review & Comparison",
+    "description": "The Edge is a 27-residence boutique condo on the north end of downtown Sarasota, delivering at the end of 2026. Location, floor plans, amenities, pricing and how it compares with the Waldorf Astoria and Mira Mar.",
+    "excerpt": "A 27-residence boutique building delivering at the end of 2026 — its location, single-family-sized floor plans and how it stacks up against the Waldorf Astoria and Mira Mar.",
+    "video_id": "kcdEObQejbk",
+    "date": "2026-11-24",
+    "categories": [
+      "Condos",
+      "Downtown Sarasota"
+    ],
+    "condo": true,
+    "guide": "sarasota-condo-guide",
+    "faq": [
+      [
+        "When will The Edge condo in Sarasota be complete?",
+        "The Edge was expected to be completed by the end of 2026, well ahead of most competing downtown projects, which are delivering between late 2027 and 2029."
+      ],
+      [
+        "How much are condos at The Edge Sarasota?",
+        "When this was recorded, available residences were around $3 million for about 3,100–3,500 sq ft — just under $1,000 per square foot. Check with us for current availability."
+      ],
+      [
+        "How many residences are at The Edge?",
+        "About 27 residences across 10 stories, served by four separate elevator stacks that open into private lobbies. Every residence is a corner unit."
+      ],
+      [
+        "How does The Edge compare with the Waldorf Astoria Sarasota?",
+        "The Waldorf has a more central location and full 24-hour hospitality service across 86 residences. The Edge offers similarly large residences with a simpler service model, lower operating costs and earlier delivery."
+      ]
+    ]
+  },
+  {
+    "slug": "florida-housing-market-problem",
+    "title": "Florida’s Housing Market Has a Big Problem Nobody Is Talking About (and What We Should Do)",
+    "seo_title": "Florida’s Real Housing Market Problem (and the Fix)",
+    "description": "Florida has more homes for sale than in years, yet many buyers can’t find anything that works. Why the homes being built no longer match today’s buyers — and three ideas for the next generation of Florida neighborhoods.",
+    "excerpt": "More homes for sale, yet buyers can’t find anything that works. Why Florida built for a buyer who no longer exists — and three ideas for what to build next.",
+    "video_id": "S_JkX9bzzww",
+    "date": "2026-11-23",
+    "categories": [
+      "Market Insights",
+      "New Construction"
+    ],
+    "condo": false,
+    "guide": "new-home-buyer-guide",
+    "faq": [
+      [
+        "Is the Florida housing market crashing?",
+        "Inventory is up, homes are sitting longer and many sellers are reducing prices, but I think the bigger issue is a mismatch: many homes were built and priced for buyers and financial conditions from 2020–2022, not for today’s buyers."
+      ],
+      [
+        "Why are Florida homes so expensive to own now?",
+        "Beyond higher prices, the total monthly cost has risen sharply: mortgage rates, homeowners and flood insurance, property taxes, and CDD and HOA fees all add up."
+      ],
+      [
+        "What is a CDD fee in Florida?",
+        "A Community Development District fee repays bonds used to build a new community’s infrastructure — roads, drainage and utilities. It appears on your property tax bill, often for about 30 years, and can add a few thousand dollars a year."
+      ]
+    ]
+  },
+  {
+    "slug": "new-home-communities-sarasota-lakewood-ranch",
+    "title": "The 5 New Home Communities I Think Will Boom Next in Sarasota",
+    "seo_title": "5 New Home Communities About to Boom in Sarasota & Lakewood Ranch",
+    "description": "Esplanade at Cammeray, Esplanade at Wellen Park, Ever Creek, Skye Ranch and coastal custom builds — the Sarasota-area new construction I expect to gain momentum next, with pricing, amenities and what’s coming in Lakewood Ranch’s Waterside expansion.",
+    "excerpt": "Esplanade at Cammeray, Esplanade at Wellen Park, Ever Creek, Skye Ranch and coastal custom builds — what’s coming and why I think buyers have been waiting for it.",
+    "video_id": "RG7TyfPPCq4",
+    "date": "2026-11-22",
+    "categories": [
+      "New Construction",
+      "Lakewood Ranch"
+    ],
+    "condo": false,
+    "guide": "lakewood-ranch-a-to-z",
+    "faq": [
+      [
+        "What new communities are coming to Lakewood Ranch’s Waterside district?",
+        "The southeastern expansion near Waterside includes Monterey by Toll Brothers, Ever Creek by Pulte, Esplanade at Cammeray by Taylor Morrison and a future Neal Communities neighborhood — roughly 4,100–4,500 homes in total."
+      ],
+      [
+        "Is Esplanade at Cammeray age-restricted?",
+        "No. Like the other Esplanade communities in the Sarasota area, it isn’t age-restricted, though it has a full-time lifestyle director and extensive social programming."
+      ],
+      [
+        "What schools are Waterside homes in Lakewood Ranch zoned for?",
+        "Waterside is in Sarasota County, and at the time of recording it was zoned to Tatum Ridge Elementary, McIntosh Middle and Booker High. Always confirm current zoning for a specific address."
+      ],
+      [
+        "Can you still build a custom home near the coast in Sarasota?",
+        "Yes. Off-market lots and design-build packages are becoming more relevant, especially in the $2–$3.5 million range — for example, near Venice Island or on Longboat Key and lower Siesta Key."
+      ]
+    ]
+  },
+  {
+    "slug": "luxury-condo-buying-mistakes-peninsula-golden-gate-point",
+    "title": "4 Mistakes to Avoid When Buying a Luxury Condo in Sarasota (Peninsula Case Study)",
+    "seo_title": "Buying a Luxury Condo in Sarasota: 4 Mistakes to Avoid",
+    "description": "Square footage vs. layout, privacy, amenities and price vs. value — four common mistakes luxury condo buyers make, using Peninsula, a 23-residence building on Golden Gate Point, as a real-world case study.",
+    "excerpt": "Square footage vs. layout, privacy, amenities and price vs. value — using Peninsula on Golden Gate Point as a real-world case study.",
+    "video_id": "Wpfj8Gl4qYc",
+    "date": "2026-11-21",
+    "categories": [
+      "Condos",
+      "Golden Gate Point"
+    ],
+    "condo": true,
+    "guide": "sarasota-condo-guide",
+    "faq": [
+      [
+        "What is Peninsula on Golden Gate Point?",
+        "Peninsula is a completed boutique condo of 23 residences in two buildings on Golden Gate Point, just outside downtown Sarasota. It has three main floor plans from about 2,400 to just over 3,000 sq ft."
+      ],
+      [
+        "What are HOA fees at Peninsula Sarasota?",
+        "When this was recorded, the sales team estimated fees of roughly $1 per air-conditioned square foot per month. Confirm current figures before you buy."
+      ],
+      [
+        "Is price per square foot a good way to compare luxury condos?",
+        "Only as a starting point. Layout, outdoor space, privacy, light and how you’ll actually live in the unit often matter more than the number of square feet."
+      ],
+      [
+        "Are discounted new construction condos a good deal?",
+        "They can be. Developers of completed buildings sometimes cut prices to free up capital, which doesn’t mean anything is wrong with the building. Compare similar units across the market before deciding."
+      ]
     ]
   }
 ]

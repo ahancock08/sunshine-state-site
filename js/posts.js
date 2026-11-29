@@ -39,5 +39,55 @@ window.SSC_POSTS = [
   "excerpt": "Where luxury buyers actually spent their money over 4.5 years, what $2M–$2.5M buys in each part of town, and a free spreadsheet to explore it yourself.",
   "url": "/articles/sarasota-luxury-home-sales-data/",
   "image": "https://i.ytimg.com/vi/xfr5Cpuqmwc/hqdefault.jpg"
+ },
+ {
+  "title": "The 7 Best Places to Live in Florida in 2027 (Based on What’s Changing)",
+  "tags": [
+   "Florida Relocation",
+   "Best Places"
+  ],
+  "excerpt": "Seven places across both coasts, the center and the northeast — what’s changing in each market for 2027 and who each one is really right for.",
+  "url": "/articles/best-places-to-live-in-florida-2027/",
+  "image": "https://i.ytimg.com/vi/lW9bZAq4Lz0/hqdefault.jpg"
+ },
+ {
+  "title": "The Edge: The Last New Downtown Sarasota Condo Until 2028? Jump or Wait",
+  "tags": [
+   "Condos",
+   "Downtown Sarasota"
+  ],
+  "excerpt": "A 27-residence boutique building delivering at the end of 2026 — its location, single-family-sized floor plans and how it stacks up against the Waldorf Astoria and Mira Mar.",
+  "url": "/articles/the-edge-condo-downtown-sarasota/",
+  "image": "https://i.ytimg.com/vi/kcdEObQejbk/hqdefault.jpg"
+ },
+ {
+  "title": "Florida’s Housing Market Has a Big Problem Nobody Is Talking About (and What We Should Do)",
+  "tags": [
+   "Market Insights",
+   "New Construction"
+  ],
+  "excerpt": "More homes for sale, yet buyers can’t find anything that works. Why Florida built for a buyer who no longer exists — and three ideas for what to build next.",
+  "url": "/articles/florida-housing-market-problem/",
+  "image": "https://i.ytimg.com/vi/S_JkX9bzzww/hqdefault.jpg"
+ },
+ {
+  "title": "The 5 New Home Communities I Think Will Boom Next in Sarasota",
+  "tags": [
+   "New Construction",
+   "Lakewood Ranch"
+  ],
+  "excerpt": "Esplanade at Cammeray, Esplanade at Wellen Park, Ever Creek, Skye Ranch and coastal custom builds — what’s coming and why I think buyers have been waiting for it.",
+  "url": "/articles/new-home-communities-sarasota-lakewood-ranch/",
+  "image": "https://i.ytimg.com/vi/RG7TyfPPCq4/hqdefault.jpg"
+ },
+ {
+  "title": "4 Mistakes to Avoid When Buying a Luxury Condo in Sarasota (Peninsula Case Study)",
+  "tags": [
+   "Condos",
+   "Golden Gate Point"
+  ],
+  "excerpt": "Square footage vs. layout, privacy, amenities and price vs. value — using Peninsula on Golden Gate Point as a real-world case study.",
+  "url": "/articles/luxury-condo-buying-mistakes-peninsula-golden-gate-point/",
+  "image": "https://i.ytimg.com/vi/Wpfj8Gl4qYc/hqdefault.jpg"
  }
 ];

@@ -269,3 +269,16 @@
 
   var y = $("#year"); if (y) y.textContent = new Date().getFullYear();
 })();
+
+/* ===== Team bio modals ===== */
+document.querySelectorAll('[data-bio]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var d = document.getElementById(btn.getAttribute('data-bio'));
+    if (d && d.showModal) { d.showModal(); document.body.style.overflow = 'hidden'; }
+  });
+});
+document.querySelectorAll('dialog.bio-modal').forEach(function (d) {
+  d.addEventListener('close', function () { document.body.style.overflow = ''; });
+  d.querySelector('.bio-close').addEventListener('click', function () { d.close(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+});

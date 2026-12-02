@@ -851,3 +851,26 @@ p { margin: 0 0 1.1em; }
   .eyebrow .line { width: 36px; }
   .cookie { gap: 1rem; }
 }
+
+/* ===== TEAM BIOS ===== */
+.member-bio-btn { margin-top: .9rem; background: none; border: 0; padding: 0; font: inherit; font-weight: 600; font-size: .95rem; color: var(--gold); cursor: pointer; letter-spacing: .02em; }
+.member-bio-btn:hover { text-decoration: underline; }
+.bio-modal { width: min(1040px, 94vw); max-height: 90vh; border: 0; border-radius: 18px; padding: 0; box-shadow: 0 30px 80px rgba(0,0,0,.35); overflow: auto; }
+.bio-modal::backdrop { background: rgba(10,10,10,.6); backdrop-filter: blur(3px); }
+.bio-close { position: absolute; top: .8rem; right: .8rem; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #f1efec; font-size: 1.8rem; line-height: 1; cursor: pointer; z-index: 2; }
+.bio-close:hover { background: var(--gold); color: #fff; }
+.bio-grid { display: grid; grid-template-columns: 300px 1fr; gap: 2.5rem; padding: 2.5rem; }
+.bio-side img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: top; border-radius: 14px; margin-bottom: 1.2rem; background: linear-gradient(180deg, #f1efec, #e3e1dd); }
+.bio-side { align-self: start; position: sticky; top: 1.5rem; }
+.bio-side h2 { text-transform: none; font-size: 1.9rem; letter-spacing: 0; margin-bottom: .3rem; }
+.bio-side .member-role { min-height: 0; }
+.bio-body { max-width: none; }
+.bio-body .lead { font-size: 1.25rem; }
+@media (max-width: 760px) {
+  .bio-grid { grid-template-columns: 1fr; padding: 1.5rem; gap: 1.2rem; }
+  .bio-side { position: static; display: grid; grid-template-columns: 96px 1fr; column-gap: 1rem; align-items: center; padding-right: 48px; }
+  .bio-side img { grid-row: span 4; width: 96px; height: auto; margin: 0; border-radius: 12px; }
+  .bio-side h2 { font-size: 1.4rem; }
+  .bio-side .member-role { font-size: .9rem; margin-bottom: .3rem; }
+  .bio-side .member-phone, .bio-side .member-email { font-size: .85rem; line-height: 1.6; }
+}

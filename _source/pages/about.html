@@ -23,6 +23,50 @@
   </div>
 </section>
 
+<!-- ============ TEAM BIOS (one <dialog> per member; open via data-bio="id") ============ -->
+<dialog class="bio-modal" id="bio-david-salkin" aria-labelledby="bio-david-salkin-name">
+  <button type="button" class="bio-close" aria-label="Close">&times;</button>
+  <div class="bio-grid">
+    <div class="bio-side">
+      <img src="/assets/img/team/david-salkin.webp" alt="David Salkin" width="800" height="1000" loading="lazy">
+      <h2 id="bio-david-salkin-name">David Salkin</h2>
+      <p class="member-role">Relocation Partner / Licensed Real Estate Agent</p>
+      <a class="member-phone" href="tel:+19418411616">(941) 841-1616</a>
+      <a class="member-email" href="mailto:David@TheSunshineStateCo.com">David@TheSunshineStateCo.com</a>
+    </div>
+    <div class="bio-body prose">
+      <p class="lead">Originally from New Jersey, Dave arrived permanently in Florida on New Year’s Day, 2021.</p>
+      <blockquote><p>“I never thought I would move out of New Jersey, but the state government made staying impossible. Moving to Florida has been an absolute joy. I wake up to sunshine and palm trees. Even though I work full time as a Realtor, I still feel like I’m on vacation every day. Everywhere I go, people are happy and friendly. I think it’s a healthier, outdoor lifestyle.”</p></blockquote>
+      <p>Dave has been married for 34 years, and their grown kids followed him down to Florida. They all enjoy the Florida beaches, the outdoor lifestyle and fishing, as well as access to Sarasota, Tampa and St. Pete for entertainment, dining and shopping.</p>
+      <blockquote><p>“Lakewood Ranch is blessed by geography. Living here gives us access to everything we could possibly want. And, coming from New Jersey, I had no idea people lived like this! We live in Esplanade at Azario, and the resort-style amenities make every day feel like we wake up in a five-star hotel. The community pool, gym, restaurants, sports courts, golf course, Bahama Bar and activities are all right here in our community. It’s an amazing way to live. As a Realtor, I get to help folks from all over the country find the perfect place to land and enjoy every day of their life.”</p></blockquote>
+      <blockquote><p>“There’s so much to discuss when you’re making the big decision to pick up your whole life and move. Having already done it, I love helping people navigate the process. If you’re thinking about making the move to Florida, I’d love to help you find the perfect community. I love living here, and I think you will, too!”</p></blockquote>
+      <p>Dave is also the award-winning author of sixteen published thrillers in various genres, including military espionage, crime, horror, science fiction, action-adventure and mystery. When he’s not helping people relocate to Florida or writing, David prefers to be fishing, scuba diving or traveling. He’s a Master Diver, gourmet chef and wine aficionado.</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="bio-modal" id="bio-jordan-mccormick" aria-labelledby="bio-jordan-mccormick-name">
+  <button type="button" class="bio-close" aria-label="Close">&times;</button>
+  <div class="bio-grid">
+    <div class="bio-side">
+      <img src="/assets/img/team/jordan-mccormick.webp?v=2" alt="Jordan McCormick" width="800" height="1000" loading="lazy">
+      <h2 id="bio-jordan-mccormick-name">Jordan McCormick</h2>
+      <p class="member-role">Relocation Partner / Licensed Real Estate Agent</p>
+      <a class="member-phone" href="tel:+19418420801">(941) 842-0801</a>
+      <a class="member-email" href="mailto:Jordan@TheSunshineStateCo.com">Jordan@TheSunshineStateCo.com</a>
+    </div>
+    <div class="bio-body prose">
+      <p class="lead">With a career spanning residential real estate, new construction, sales leadership, property management, leasing and marketing, Jordan brings a well-rounded perspective and a wealth of experience to every client relationship.</p>
+      <p>Having worked in nearly every facet of the real estate industry, she understands that buying or selling a home is about far more than a transaction. It’s about finding the right fit for your life.</p>
+      <p>A Sarasota resident for more than a decade, Jordan has developed a deep appreciation for the lifestyle that makes this area so special. From Lakewood Ranch to Wellen Park and everywhere in between, she loves exploring the communities, enjoying the area’s endless activities, spending time with her family and discovering new local restaurants. Her firsthand knowledge and genuine love for the area allow her to help clients navigate not only the real estate market, but also the neighborhoods, communities and lifestyle opportunities that make Southwest Florida home.</p>
+      <blockquote><p>Lifestyle fit comes first, and the home comes second.</p></blockquote>
+      <p>Jordan’s approach is centered on understanding each client’s priorities, how they envision their daily life and what matters most to them. With that insight, she thoughtfully matches clients with the communities and homes that best align with their individual needs, goals and lifestyle.</p>
+      <p>At the heart of Jordan’s business are three principles: white-glove customer service, honesty and integrity. She is committed to providing a personalized, seamless experience, building lasting relationships and making sure her clients feel informed, supported and confident every step of the way.</p>
+      <p>Whether you’re relocating to the area, searching for your next home or navigating your next chapter, Jordan is passionate about helping you find not just a house, but a place and lifestyle you’ll truly love.</p>
+    </div>
+  </div>
+</dialog>
+
 <!-- ============ TEAM DIRECTORY ============ -->
 <section class="team-dir" id="team">
   <div class="container">
@@ -53,6 +97,7 @@
         <p class="member-role">Relocation Partner / Licensed Real Estate Agent</p>
         <a class="member-phone" href="tel:+19418411616">(941) 841-1616</a>
         <a class="member-email" href="mailto:David@TheSunshineStateCo.com">David@TheSunshineStateCo.com</a>
+        <button type="button" class="member-bio-btn" data-bio="bio-david-salkin">Read Dave’s story <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="member" data-group="agent">
@@ -64,11 +109,12 @@
       </article>
 
       <article class="member" data-group="agent">
-        <div class="member-photo"><img src="/assets/img/team/jordan-mccormick.webp" alt="Jordan McCormick" width="800" height="1000" loading="lazy"></div>
+        <div class="member-photo"><img src="/assets/img/team/jordan-mccormick.webp?v=2" alt="Jordan McCormick" width="800" height="1000" loading="lazy"></div>
         <h3>Jordan McCormick</h3>
         <p class="member-role">Relocation Partner / Licensed Real Estate Agent</p>
         <a class="member-phone" href="tel:+19418420801">(941) 842-0801</a>
         <a class="member-email" href="mailto:Jordan@TheSunshineStateCo.com">Jordan@TheSunshineStateCo.com</a>
+        <button type="button" class="member-bio-btn" data-bio="bio-jordan-mccormick">Read Jordan’s story <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="member" data-group="agent">
